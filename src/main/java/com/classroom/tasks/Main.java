@@ -1,7 +1,6 @@
 package com.classroom.tasks;
 
 public class Main {
-
     public static void main(String[] args) {
         System.out.println("Student Java Group Tasks");
         System.out.println("========================");
@@ -10,6 +9,16 @@ public class Main {
         System.out.println("1. Task1TextStatistics");
         System.out.println("2. Task2PasswordStrengthChecker");
         System.out.println("3. Task3NumberPatternAnalyzer");
+        Task3NumberPatternAnalyzer sumResult = new Task3NumberPatternAnalyzer();
+        System.out.println(sumResult.isEven(4));
+        System.out.println(sumResult.positiveNegativeOrZero(5));
+        System.out.println(sumResult.sumFromOneTo(5));
+        System.out.println(sumResult.sumFromOneTo(0));
+        System.out.println(sumResult.sumFromOneTo(-3));
+
+
+
+        System.out.println();
         System.out.println("4. Task4ShoppingCartCalculator");
         System.out.println("5. Task5GradebookReporter");
         System.out.println("6. Task6SimpleTextEncoder");
